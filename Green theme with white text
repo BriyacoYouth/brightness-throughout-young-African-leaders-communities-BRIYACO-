@@ -1,0 +1,55 @@
+<style>
+    /* General body style */
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        color: #fff; /* White text */
+        background: linear-gradient(to bottom, #27ae60, #2ecc71); /* Green gradient background */
+    }
+
+    /* Header */
+    header {
+        background-color: rgba(39, 174, 96, 0.9); /* Slightly darker green header */
+        padding: 20px;
+        text-align: center;
+    }
+
+    /* Navigation links */
+    nav a {
+        color: #fff;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+        color: #f1c40f; /* Highlight on hover */
+    }
+
+    /* Sections */
+    section {
+        padding: 50px 20px;
+        margin: 20px auto;
+        background-color: rgba(46, 204, 113, 0.9); /* Lighter green sections */
+        border-radius: 12px;
+        max-width: 900px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    /* Section headers */
+    section h2 {
+        margin-top: 0;
+        color: #fff;
+    }
+
+    /* Footer */
+    footer {
+        background-color: rgba(39, 174, 96, 0.9); /* Same dark green as header */
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+    }
+</style>
